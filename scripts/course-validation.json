@@ -1,0 +1,69 @@
+{
+  "search": [
+    {
+      "algorithm": "sequential",
+      "records": 300,
+      "asl": 150.5
+    },
+    {
+      "algorithm": "binary",
+      "records": 300,
+      "asl": 7.326666666666667
+    },
+    {
+      "algorithm": "bst",
+      "records": 300,
+      "asl": 10.546666666666667
+    },
+    {
+      "algorithm": "btree",
+      "records": 300,
+      "asl": 6.276666666666666
+    },
+    {
+      "algorithm": "hashLinear",
+      "records": 300,
+      "asl": 2.09
+    },
+    {
+      "algorithm": "hashChain",
+      "records": 300,
+      "asl": 1.3366666666666667
+    }
+  ],
+  "sort": [
+    {
+      "algorithm": "insert",
+      "rows": 287,
+      "comparisons": 21062,
+      "moves": 21353,
+      "output": 287
+    },
+    {
+      "algorithm": "quick",
+      "rows": 28,
+      "comparisons": 147,
+      "moves": 108,
+      "output": 28
+    },
+    {
+      "algorithm": "heap",
+      "rows": 6,
+      "comparisons": 14,
+      "moves": 17,
+      "output": 3
+    },
+    {
+      "algorithm": "merge",
+      "rows": 193,
+      "comparisons": 1172,
+      "moves": 1481,
+      "output": 193
+    }
+  ],
+  "graph": {
+    "arcs": 5400,
+    "c40": 6,
+    "beijing": 18
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "testedAt": "2026-11-29T21:19:39.659Z",
+  "textCases": 267,
+  "frameChecks": 9690,
+  "sortCases": 52,
+  "searchCases": 28,
+  "sourceStageMappings": 215,
+  "performance": [
+    {
+      "algorithm": "insert",
+      "direction": "asc",
+      "records": 287,
+      "frames": 167,
+      "totalEvents": 42417,
+      "bytes": 922431,
+      "wallMs": 110.54,
+      "nativeUs": 84747.256,
+      "comparisons": 21062,
+      "moves": 21353
+    },
+    {
+      "algorithm": "insert",
+      "direction": "desc",
+      "records": 287,
+      "frames": 163,
+      "totalEvents": 41376,
+      "bytes": 900517,
+      "wallMs": 90.15,
+      "nativeUs": 66217.231,
+      "comparisons": 20542,
+      "moves": 20832
+    },
+    {
+      "algorithm": "quick",
+      "direction": "asc",
+      "records": 28,
+      "frames": 144,
+      "totalEvents": 285,
+      "bytes": 229337,
+      "wallMs": 15.79,
+      "nativeUs": 8764.805,
+      "comparisons": 147,
+      "moves": 108
+    },
+    {
+      "algorithm": "quick",
+      "direction": "desc",
+      "records": 28,
+      "frames": 155,
+      "totalEvents": 307,
+      "bytes": 228453,
+      "wallMs": 14.28,
+      "nativeUs": 7409.594,
+      "comparisons": 163,
+      "moves": 114
+    },
+    {
+      "algorithm": "heap",
+      "direction": "asc",
+      "records": 6,
+      "frames": 43,
+      "totalEvents": 43,
+      "bytes": 17694,
+      "wallMs": 1.61,
+      "nativeUs": 934.392,
+      "comparisons": 14,
+      "moves": 20
+    },
+    {
+      "algorithm": "heap",
+      "direction": "desc",
+      "records": 6,
+      "frames": 40,
+      "totalEvents": 40,
+      "bytes": 16430,
+      "wallMs": 1.06,
+      "nativeUs": 488.124,
+      "comparisons": 14,
+      "moves": 17
+    },
+    {
+      "algorithm": "merge",
+      "direction": "asc",
+      "records": 193,
+      "frames": 143,
+      "totalEvents": 4520,
+      "bytes": 662142,
+      "wallMs": 66.72,
+      "nativeUs": 49181.115,
+      "comparisons": 1172,
+      "moves": 1481
+    },
+    {
+      "algorithm": "merge",
+      "direction": "desc",
+      "records": 193,
+      "frames": 142,
+      "totalEvents": 4502,
+      "bytes": 658944,
+      "wallMs": 68.11,
+      "nativeUs": 51063.159,
+      "comparisons": 1154,
+      "moves": 1481
+    }
+  ],
+  "sourceSha256": "7cfa2d065d22cb0a5897d9861556762fa2ae9785b055916b47684e76b4566ecf",
+  "wasmSha256": "bcc94729cfed2b704c943c2c6fea886f983df98903c210ce328a7415b187a760"
+}

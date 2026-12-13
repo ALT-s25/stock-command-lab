@@ -1,0 +1,16 @@
+.local/
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+
+spring-backend/target/
+.openai/
+.idea/
+*.dpapi
+*.pem
+*.key
+*.jar
+*.log
+__pycache__/

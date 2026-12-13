@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "testedAt": "2026-11-29T20:41:01.178Z",
+  "runtime": "Node executing compiled C++ WebAssembly",
+  "realGraph": {
+    "entities": 1439,
+    "triples": 2700
+  },
+  "expansionCases": 1610,
+  "pathCases": 165,
+  "frameChecks": 21329,
+  "teacherNeighborRegression": {
+    "industry": "C36",
+    "stocks": 14,
+    "triples": 126
+  },
+  "catalogEntries": 19,
+  "teacherOriginalFiles": 20,
+  "runtimeExcerpts": 46,
+  "sourceSha256": "ea48a803760765591545420612ea6ee2b5bfe12fdefa4fddcfdb305d6781bbd8",
+  "wasmSha256": "bc6f3822109d2cc5c35979f47531e114afbdccd32a0889dfb1b065c46db8c703"
+}

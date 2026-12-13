@@ -1,0 +1,139 @@
+{
+  "nativeCases": 235,
+  "wasmSearchCases": 2100,
+  "summary": [
+    {
+      "algorithm": "sequential",
+      "asl": 150.5,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "binary",
+      "asl": 7.326666666666667,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "bst",
+      "asl": 10.546666666666667,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "btree",
+      "asl": 6.276666666666666,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "trie",
+      "asl": 27.813333333333333,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "hashLinear",
+      "asl": 2.09,
+      "successfulChecks": 300
+    },
+    {
+      "algorithm": "hashChain",
+      "asl": 1.3366666666666667,
+      "successfulChecks": 300
+    }
+  ],
+  "selected": {
+    "name": "ST纳川",
+    "english": "Fujian Nachuan Pipe Technology",
+    "index": 198,
+    "sequential": {
+      "found": 198,
+      "comparisons": 199,
+      "asl": 150.5,
+      "hashIndex": -1,
+      "hitSlot": -1,
+      "nodeCount": 0
+    },
+    "binary": {
+      "found": 198,
+      "comparisons": 6,
+      "asl": 7.326666666666667,
+      "hashIndex": -1,
+      "hitSlot": -1,
+      "nodeCount": 0
+    },
+    "bst": {
+      "found": 198,
+      "comparisons": 10,
+      "asl": 10.546666666666667,
+      "hashIndex": -1,
+      "hitSlot": -1,
+      "nodeCount": 300
+    },
+    "btree": {
+      "found": 198,
+      "comparisons": 7,
+      "asl": 6.276666666666666,
+      "hashIndex": -1,
+      "hitSlot": -1,
+      "nodeCount": 224
+    },
+    "trie": {
+      "found": 198,
+      "comparisons": 30,
+      "asl": 27.813333333333333,
+      "hashIndex": -1,
+      "hitSlot": -1,
+      "nodeCount": 64
+    },
+    "hashLinear": {
+      "found": 198,
+      "comparisons": 3,
+      "asl": 2.09,
+      "hashIndex": 246,
+      "hitSlot": 248,
+      "nodeCount": 0
+    },
+    "hashChain": {
+      "found": 198,
+      "comparisons": 1,
+      "asl": 1.3366666666666667,
+      "hashIndex": 246,
+      "hitSlot": 246,
+      "nodeCount": 0
+    }
+  },
+  "neighborChecks": [
+    {
+      "entity": "C36",
+      "stockCount": 14,
+      "triples": 126,
+      "nodes": 80,
+      "elapsedUs": 21922.621
+    },
+    {
+      "entity": "C40",
+      "stockCount": 6,
+      "triples": 54,
+      "nodes": 41,
+      "elapsedUs": 8505.215
+    },
+    {
+      "entity": "北京市",
+      "stockCount": 18,
+      "triples": 162,
+      "nodes": 106,
+      "elapsedUs": 8784.517
+    },
+    {
+      "entity": "上海市",
+      "stockCount": 29,
+      "triples": 261,
+      "nodes": 160,
+      "elapsedUs": 9312.306
+    },
+    {
+      "entity": "THIS_DOES_NOT_EXIST",
+      "stockCount": 0,
+      "triples": 0,
+      "nodes": 0,
+      "elapsedUs": 7393.594
+    }
+  ]
+}

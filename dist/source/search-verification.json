@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "stocks": 300,
+  "hitCases": 4200,
+  "missCases": 42,
+  "prefixCases": 787,
+  "frameCases": 501,
+  "allNamesBMP": true,
+  "rawChineseTrieSupported": false,
+  "rawChineseTrieMissSerializes": true,
+  "c40Heap": {
+    "comparisons": 14,
+    "moves": 17,
+    "frames": 40,
+    "result": [
+      2,
+      1,
+      0
+    ]
+  },
+  "sourceSha256": "3ceac518c557d164bd0a2412325f24fe852c28d3e2234d7f208daec596d90c95",
+  "wasmSha256": "1b4641e0f85efa4c75ffd968f9fced16f0ea435b9143057aa11e6199e27a1a22",
+  "reports": [
+    {
+      "field": "name",
+      "algorithm": "sequential",
+      "encoding": "none",
+      "asl": 150.5,
+      "sampleComparisons": 199,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "name",
+      "algorithm": "binary",
+      "encoding": "none",
+      "asl": 7.326666666666667,
+      "sampleComparisons": 8,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "name",
+      "algorithm": "bst",
+      "encoding": "none",
+      "asl": 11.15,
+      "sampleComparisons": 7,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "name",
+      "algorithm": "btree",
+      "encoding": "none",
+      "asl": 6.26,
+      "sampleComparisons": 7,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "name",
+      "algorithm": "trie",
+      "encoding": "four-hex-digits-per-UTF16-unit",
+      "asl": 15.52,
+      "sampleComparisons": 16,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "name",
+      "algorithm": "hashLinear",
+      "encoding": "none",
+      "asl": 2.316666666666667,
+      "sampleComparisons": 1,
+      "sampleHashHome": 144,
+      "sampleHashHit": 144
+    },
+    {
+      "field": "name",
+      "algorithm": "hashChain",
+      "encoding": "none",
+      "asl": 1.3766666666666667,
+      "sampleComparisons": 1,
+      "sampleHashHome": 144,
+      "sampleHashHit": 144
+    },
+    {
+      "field": "code",
+      "algorithm": "sequential",
+      "encoding": "none",
+      "asl": 150.5,
+      "sampleComparisons": 199,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "code",
+      "algorithm": "binary",
+      "encoding": "none",
+      "asl": 7.326666666666667,
+      "sampleComparisons": 8,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "code",
+      "algorithm": "bst",
+      "encoding": "none",
+      "asl": 9.106666666666667,
+      "sampleComparisons": 9,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "code",
+      "algorithm": "btree",
+      "encoding": "none",
+      "asl": 6.263333333333334,
+      "sampleComparisons": 7,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "code",
+      "algorithm": "trie",
+      "encoding": "none",
+      "asl": 6,
+      "sampleComparisons": 6,
+      "sampleHashHome": -1,
+      "sampleHashHit": -1
+    },
+    {
+      "field": "code",
+      "algorithm": "hashLinear",
+      "encoding": "none",
+      "asl": 11.493333333333334,
+      "sampleComparisons": 4,
+      "sampleHashHome": 214,
+      "sampleHashHit": 217
+    },
+    {
+      "field": "code",
+      "algorithm": "hashChain",
+      "encoding": "none",
+      "asl": 1.5133333333333334,
+      "sampleComparisons": 1,
+      "sampleHashHome": 214,
+      "sampleHashHit": 214
+    }
+  ],
+  "testedAt": "2026-11-29T20:04:20.838Z",
+  "runtime": "Node.js executing the deployed C++ WebAssembly module",
+  "change": "Reject non-ASCII Trie query bytes before appending to JSON trace prefix; preserve the ASCII-only teacher algorithm and encoded-name adapter semantics."
+}

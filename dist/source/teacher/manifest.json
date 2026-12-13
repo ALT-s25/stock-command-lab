@@ -1,0 +1,148 @@
+{
+  "archive": "01_源码.zip",
+  "fileCount": 20,
+  "byteForByteCopies": false,
+  "files": [
+    {
+      "path": "source/teacher/01_read_print.cpp",
+      "title": "01_read_print.cpp",
+      "sha256": "aa533dd3ba005d2f9234b535c837dace085ad18cd2b7274c41f34f3ac2c7a951",
+      "originalArchivePath": "01_源码/01_read_print.cpp",
+      "byteLength": 6120
+    },
+    {
+      "path": "source/teacher/02_delete.cpp",
+      "title": "02_delete.cpp",
+      "sha256": "1fa0ed7d44aa4712a9f44770cc2022ac2bd9eea8feaedecf9467230b41c309ca",
+      "originalArchivePath": "01_源码/02_delete.cpp",
+      "byteLength": 1759
+    },
+    {
+      "path": "source/teacher/03_modify.cpp",
+      "title": "03_modify.cpp",
+      "sha256": "da72aa35d03e5270fdbe9e035ef04ec8f55f9e90167cba2fecbb01633c52e4f0",
+      "originalArchivePath": "01_源码/03_modify.cpp",
+      "byteLength": 1466
+    },
+    {
+      "path": "source/teacher/04_seq_search.cpp",
+      "title": "04_seq_search.cpp",
+      "sha256": "0b58f81e4fcca6b540b0122011a7ec3c76cc1a54415b3c54b573118a88c543c3",
+      "originalArchivePath": "01_源码/04_seq_search.cpp",
+      "byteLength": 1006
+    },
+    {
+      "path": "source/teacher/05_bubble_binary.cpp",
+      "title": "05_bubble_binary.cpp",
+      "sha256": "c579f587be7ca32e4053c0009f03cb36f2a734b8dd463049e405fa824b847c95",
+      "originalArchivePath": "01_源码/05_bubble_binary.cpp",
+      "byteLength": 2083
+    },
+    {
+      "path": "source/teacher/06_bst.cpp",
+      "title": "06_bst.cpp",
+      "sha256": "01d91d134734cb9af6a5bedd45365d32e6f26eff65de1c5de61cc8eb620c6dd1",
+      "originalArchivePath": "01_源码/06_bst.cpp",
+      "byteLength": 2058
+    },
+    {
+      "path": "source/teacher/07_btree.cpp",
+      "title": "07_btree.cpp",
+      "sha256": "55b05218f61e66875c047d38440b346249104d09964e03b6c09c0906afdde5aa",
+      "originalArchivePath": "01_源码/07_btree.cpp",
+      "byteLength": 4511
+    },
+    {
+      "path": "source/teacher/08_trie.cpp",
+      "title": "08_trie.cpp",
+      "sha256": "1bdc852cdb6f99abd08d04fd0baab92f799c610f78f39598a936e222c8d7c254",
+      "originalArchivePath": "01_源码/08_trie.cpp",
+      "byteLength": 3032
+    },
+    {
+      "path": "source/teacher/09_hash_open.cpp",
+      "title": "09_hash_open.cpp",
+      "sha256": "f7dec55ee4e88167d64a570295d43cd09b80431b9dd69090070fc14b007fcf15",
+      "originalArchivePath": "01_源码/09_hash_open.cpp",
+      "byteLength": 3071
+    },
+    {
+      "path": "source/teacher/10_hash_chain.cpp",
+      "title": "10_hash_chain.cpp",
+      "sha256": "b0d0f5146db9553d6221fb98a999e03a2700686a86b4403d8a90486c46677702",
+      "originalArchivePath": "01_源码/10_hash_chain.cpp",
+      "byteLength": 2928
+    },
+    {
+      "path": "source/teacher/11_insert_sort.cpp",
+      "title": "11_insert_sort.cpp",
+      "sha256": "c42e0f403b4b70afc831f73737d558a0ca64a7bce3e2329c11543dba1c77c159",
+      "originalArchivePath": "01_源码/11_insert_sort.cpp",
+      "byteLength": 2851
+    },
+    {
+      "path": "source/teacher/12_quick_sort.cpp",
+      "title": "12_quick_sort.cpp",
+      "sha256": "4a0c84e895c810dca14ead43286a097c016bd11835b0beedca50c2e5c790b17c",
+      "originalArchivePath": "01_源码/12_quick_sort.cpp",
+      "byteLength": 2519
+    },
+    {
+      "path": "source/teacher/13_heap_top3.cpp",
+      "title": "13_heap_top3.cpp",
+      "sha256": "704f2db67704ecee85c9a129a1839189b040e56dda196fb080634e1716b3edbe",
+      "originalArchivePath": "01_源码/13_heap_top3.cpp",
+      "byteLength": 3100
+    },
+    {
+      "path": "source/teacher/14_merge_sort.cpp",
+      "title": "14_merge_sort.cpp",
+      "sha256": "1899cbed9562d31ee72f90999262e02a8d106de737f902aa612f70cda7c0b0b6",
+      "originalArchivePath": "01_源码/14_merge_sort.cpp",
+      "byteLength": 3502
+    },
+    {
+      "path": "source/teacher/15_bf_entity.cpp",
+      "title": "15_bf_entity.cpp",
+      "sha256": "a39fe628ca058d91e4e1aff1d81c80144afc899485fcd15b2be677d8aac87002",
+      "originalArchivePath": "01_源码/15_bf_entity.cpp",
+      "byteLength": 4365
+    },
+    {
+      "path": "source/teacher/16_relation.cpp",
+      "title": "16_relation.cpp",
+      "sha256": "887a3f3c4ef1189dd9da1f0f56f001b20ce3fadd95aba1609de96db042686d16",
+      "originalArchivePath": "01_源码/16_relation.cpp",
+      "byteLength": 2091,
+      "note": "2026-12-04 按任务书精确匹配；位置数组统一4096。"
+    },
+    {
+      "path": "source/teacher/17_adjlist.cpp",
+      "title": "17_adjlist.cpp",
+      "sha256": "e228248697269fadcc691f5a52e0c61d8911a8b57f7dc97d2e807ff2ae967474",
+      "originalArchivePath": "01_源码/17_adjlist.cpp",
+      "byteLength": 3443
+    },
+    {
+      "path": "source/teacher/18_graph_search.cpp",
+      "title": "18_graph_search.cpp",
+      "sha256": "7a3db0fee023a215af860854b1b13189e4799672eb253cd9f7caf4aba4de01bd",
+      "originalArchivePath": "01_源码/18_graph_search.cpp",
+      "byteLength": 2030
+    },
+    {
+      "path": "source/teacher/本地可运行/delete_full.cpp",
+      "title": "本地可运行/delete_full.cpp",
+      "sha256": "b46c16e3658af27c70ee34b7235033b2f07f4885206b1113121d2c32b2756db5",
+      "originalArchivePath": "01_源码/本地可运行/delete_full.cpp",
+      "byteLength": 9163
+    },
+    {
+      "path": "source/teacher/本地可运行/read_print_full.cpp",
+      "title": "本地可运行/read_print_full.cpp",
+      "sha256": "ffa09895b3f7d139c5cf5751967637622220d2cc7aab246cad390ce6bafc6a89",
+      "originalArchivePath": "01_源码/本地可运行/read_print_full.cpp",
+      "byteLength": 11330
+    }
+  ]
+}

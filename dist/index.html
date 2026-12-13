@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111714">
+  <meta name="description" content="进入股票研究指挥台，浏览全部课设数据、真实K线与公司关系，回放查找和排序过程，并查看对应C++源码。">
+  <title>股海 · 战术研究台</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css"><link rel="stylesheet" href="scene.css"><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="market-view.css"><link rel="stylesheet" href="search-view.css"><link rel="stylesheet" href="sort-scene.css"><link rel="stylesheet" href="sort-view.css"><link rel="stylesheet" href="data-view.css"><link rel="stylesheet" href="profile-view.css"><link rel="stylesheet" href="graph-view.css"><link rel="stylesheet" href="source-viewer.css"><link rel="stylesheet" href="text-scene.css">
+  <script src="engine/engine.js" defer></script>
+  <script type="module" src="app.js"></script>
+<link rel="stylesheet" href="ai-view.css">
+<link rel="stylesheet" href="cosmic-theme.css">
+<script type="module" src="cosmic-theme.js"></script>
+<link rel="stylesheet" href="research-view.css">
+<link rel="stylesheet" href="sort-layout.css">
+<link rel="stylesheet" href="lesson-view.css">
+</head>
+<body>
+  <div class="world" aria-hidden="true"><div class="world-image"></div><div class="world-shade"></div><div class="world-grain"></div></div>
+  <div class="app-shell">
+    <header class="masthead">
+      <a class="brand" id="homeBrand" href="#market" aria-label="股海，返回研究台"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 30V10l10-6v20l10-6V4l10 6v20l-10 6V23l-10 6v7Z" fill="currentColor"/></svg><span>股海<span class="brand-sub">战术研究台</span></span></a>
+      <nav class="main-tabs" aria-label="系统模块"><button type="button" data-view="market" class="mode-tab active">行情地图</button><button type="button" data-view="data" class="mode-tab">市场研究</button><button type="button" data-view="search" class="mode-tab">数据查找</button><button type="button" data-view="sort" class="mode-tab">排序分析</button><button type="button" data-view="graph" class="mode-tab">知识图谱</button><button type="button" data-view="lessons" class="mode-tab">教学动画</button><button type="button" data-view="ai" class="mode-tab">AI 问答</button></nav>
+      <div class="header-tools"><button type="button" class="source-global-button" id="sourceButton" aria-label="查看全部算法源代码"><span aria-hidden="true">〈/〉</span> 源码</button><button class="icon-button" id="helpButton" aria-label="操作指引" title="操作指引">?</button><button class="icon-button" id="fullscreenButton" aria-label="全屏研究台" title="全屏研究台"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/></svg></button></div>
+    </header>
+    <main id="marketWorkspace" class="workspace" aria-label="行情总览"></main>
+    <main id="dataWorkspace" class="workspace" aria-label="数据总览" hidden></main>
+    <main id="profileWorkspace" class="workspace" aria-label="个股研究" hidden></main>
+    <main id="graphWorkspace" class="workspace" aria-label="知识图谱" hidden></main>
+    <main id="searchWorkspace" class="workspace" aria-label="数据查找" hidden></main>
+    <main id="aiWorkspace" class="workspace" aria-label="AI 问答" hidden></main>
+    <main id="lessonsWorkspace" class="workspace" aria-label="教学动画" hidden></main>
+    <main id="sortWorkspace" class="workspace" aria-label="排序分析" hidden></main>
+  </div>
+  <dialog id="helpDialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><span class="eyebrow">QUICK START</span><h2>进入研究现场</h2><ol><li><strong>行情地图</strong><p>在行业地图中选择板块，查看公司和历史走势。地图面积表示成交量，颜色表示行业内股票的等权平均涨跌幅。</p></li><li><strong>市场研究</strong><p>浏览全部股票、历史行情、实体和关系。打开个股研究，查看真实日、周、月K线、成交量、均线及公司档案。</p></li><li><strong>数据查找</strong><p>输入名称或代码，对比七种方法的实际访问数与平均查找长度，再回看完整路径、区间收缩或散列寻址。</p></li><li><strong>排序分析</strong><p>插入分析全市场当日、快排分析城市当日、堆排序分析行业当日，归并分析行业历日总量。双算法对比共用明确选定的一套数据。默认播完本轮暂停，下一轮可直接定位；连续回放会逐条加载真实执行步骤。</p></li><li><strong>知识图谱与源码</strong><p>空间图谱支持拖动空白平移、Shift 加拖动空白旋转，也可使用旋转和俯仰按钮。点击节点或关系，联动查看公司、三元组和 K 线。文本分析将原文、规则和结果联动展示；点击阶段或结果可定位真实执行步骤，也可逐字符回放。源码工作台支持搜索、按原行号跳转、选段复制和完整文件阅读；手动阅读后可返回最新执行位置。</p></li></ol><p class="dialog-note">排序快捷键：空格播放 / 暂停，左右方向键单步。系统使用原始 C++ 逻辑生成执行记录；场景动画只负责呈现。</p><div class="help-downloads"><a class="source-link" href="source/core.cpp" download>下载 C++ 运算源码</a><a class="source-link" href="downloads/stock-research-source.zip" download>下载完整项目</a></div><form method="dialog"><button class="primary-button">开始研究</button></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
